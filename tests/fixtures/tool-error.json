@@ -1,0 +1,14 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "content": [
+      {"type": "text", "text": "PARSER_TIMEOUT: Parsing timed out; try a shorter SQL input."}
+    ],
+    "isError": true,
+    "_meta": {
+      "code": "PARSER_TIMEOUT",
+      "diagnostic_id": "synthetic-diagnostic-id"
+    }
+  }
+}

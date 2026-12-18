@@ -1,0 +1,11 @@
+interface:
+  display_name: "SQL Migrate"
+  short_description: "Convert SQL Server or Oracle SQL with SQL Migrate MCP"
+  default_prompt: "Use $sql-migrate to convert this SQL to PostgreSQL and show any warnings."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "sql-migrate"
+      description: "SQL Migrate SQL conversion service"
+      transport: "streamable_http"
+      url: "https://sql.wula.online/mcp"

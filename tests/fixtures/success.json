@@ -1,0 +1,21 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "content": [
+      {"type": "text", "text": "SELECT id FROM dbo.users ORDER BY id LIMIT 1;"},
+      {"type": "text", "text": "Remaining quota: 1 today, 53 this month, 10.0 MiB input this month."}
+    ],
+    "_meta": {
+      "request_id": "synthetic-request-id",
+      "usage": {
+        "limits": {"daily": 2, "monthly": 60, "bytes": 10485760, "input-bytes": 102400},
+        "used": {"daily": 1, "monthly": 7, "bytes": 864},
+        "remaining": {"daily": 1, "monthly": 53, "bytes": 10484896},
+        "reset": {"daily": "2026-12-17T00:00:00Z", "monthly": "2027-01-01T00:00:00Z"},
+        "paused": false
+      },
+      "diagnostic_id": "synthetic-diagnostic-id"
+    }
+  }
+}
