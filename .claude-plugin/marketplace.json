@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "sql-migrate",
+  "owner": {
+    "name": "SQL Migrate",
+    "url": "https://sql.wula.online/"
+  },
+  "metadata": {
+    "description": "Claude Code plugins for SQL Migrate",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "sql-migrate",
+      "source": "./",
+      "description": "Convert SQL through the SQL Migrate MCP service.",
+      "version": "1.0.0",
+      "category": "developer-tools",
+      "tags": ["sql", "database", "migration", "mcp"]
+    }
+  ]
+}

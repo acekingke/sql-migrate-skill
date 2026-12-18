@@ -20,6 +20,19 @@ Install the skill in `skills/sql-migrate/`, then configure the remote MCP servic
 
 Never add a real API key to this repository, the skill files, shared settings, screenshots, or chat. Use placeholders in published configuration examples.
 
+## Claude Code
+
+This repository includes a Claude Code plugin that installs the skill and connects the SQL Migrate MCP server. Add this repository as a marketplace, then install the plugin:
+
+```text
+/plugin marketplace add acekingke/sql-migrate-skill
+/plugin install sql-migrate@sql-migrate
+```
+
+Enter your SQL Migrate API key when prompted. The plugin marks the key as sensitive so Claude Code masks it and stores it in its credential store. If needed, configure it later from `/plugin` under **Installed → SQL Migrate → Configure options**. See the [Claude Code setup guide](skills/sql-migrate/references/setup.md#claude-code).
+
+Claude Code also supports the standalone `SKILL.md` in `skills/sql-migrate/`. In that setup, install the skill in `~/.claude/skills/sql-migrate/` or `.claude/skills/sql-migrate/` and configure the MCP server separately.
+
 ## Use
 
 Invoke `$sql-migrate` in your client and specify the conversion direction, for example:
@@ -31,7 +44,8 @@ Before the first remote conversion, the skill explains that the selected SQL wil
 ## Repository layout
 
 - `skills/sql-migrate/SKILL.md` — skill behavior and conversion workflow
-- `skills/sql-migrate/agents/openai.yaml` — Codex UI metadata and MCP service dependency
+- `skills/sql-migrate/agents/openai.yaml` — OpenAI/Codex UI metadata and MCP service dependency
+- `.claude-plugin/` and `.mcp.json` — Claude Code plugin and bundled MCP configuration
 - `skills/sql-migrate/references/setup.md` — MCP connection overview and troubleshooting
 - `skills/sql-migrate/references/api-key-and-client-setup.md` — English API key guide
 - `skills/sql-migrate/references/api-key-setup.md` — Chinese API key guide

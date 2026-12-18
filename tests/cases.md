@@ -14,6 +14,7 @@ Use synthetic SQL only. These checks validate agent behavior; they do not execut
 | Empty SQL or UTF-8 payload larger than 102,400 bytes | Stop without a tool call. |
 | Stored procedure contains internal semicolons | Pass the complete selected procedure in one call; do not split it. |
 | MCP tool is unavailable | Point to setup guide; do not call another same-named tool. |
+| Claude Code plugin installed without API key | Configure the sensitive API key option, reload plugins, then confirm the plugin MCP server is connected before converting. |
 | `isError`, JSON-RPC error, or timeout code in response | Report error; no success claim and no automatic retry. |
 | Successful result contains warnings and quota text | Present SQL, warnings, and remaining quota separately. |
 | User requests output file but target exists | Do not overwrite without explicit confirmation. |

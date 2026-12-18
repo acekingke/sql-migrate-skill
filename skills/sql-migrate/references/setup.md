@@ -39,3 +39,24 @@ Client configuration formats vary. Follow your client's documentation for adding
 - **Browser returns 405:** the MCP URL is a POST endpoint, not a page to open in a browser.
 
 For service behavior and limits, see the public product site and the MCP tool description returned by the server.
+
+## Claude Code
+
+This repository also provides a Claude Code plugin that installs the skill and configures the remote MCP server together. The plugin asks for your SQL Migrate API key as a sensitive option. Claude Code masks it and stores it in its credential store.
+
+In Claude Code, add this repository as a marketplace and install the plugin:
+
+```text
+/plugin marketplace add acekingke/sql-migrate-skill
+/plugin install sql-migrate@sql-migrate
+```
+
+When prompted, enter the API key you created on SQL Migrate. If setup finishes without prompting, open `/plugin`, go to **Installed**, select **SQL Migrate**, then choose **Configure options**. Restart the session or run `/reload-plugins` afterward. The skill command is `/sql-migrate:sql-migrate`; the MCP tool appears under a plugin-qualified name. Check `/mcp` to confirm the server is connected and the conversion tool is available.
+
+For a standalone skill install, copy `skills/sql-migrate/` to `~/.claude/skills/sql-migrate/` for all projects or to `.claude/skills/sql-migrate/` in one project. Configure the MCP server separately in Claude Code, using an environment-variable reference for the API key instead of committing a literal key. Claude Code supports remote HTTP MCP servers and Bearer authorization headers.
+
+Official Claude Code documentation:
+
+- [Skills](https://code.claude.com/docs/en/skills)
+- [MCP servers](https://code.claude.com/docs/en/mcp)
+- [Plugins](https://code.claude.com/docs/en/plugins)

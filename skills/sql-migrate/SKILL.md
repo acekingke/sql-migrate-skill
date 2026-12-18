@@ -13,7 +13,7 @@ Use the SQL Migrate MCP service to convert a user-selected SQL snippet or explic
 2. Use only SQL that the user provided, selected, or explicitly asked you to read from a file. Do not inspect unrelated files.
 3. Tell the user before the first remote conversion that the selected SQL will be sent to SQL Migrate and counted against their account quota. Ask for confirmation if they have not authorized sending it. If it contains credentials or real sensitive data, ask them to redact it first.
 4. Check the SQL is non-empty and no larger than 102,400 UTF-8 bytes. Do not split procedures or scripts at semicolons. If the size cannot be determined reliably, ask the user to provide a smaller input.
-5. Confirm the `convert_sql` MCP tool is available from the SQL Migrate server. If it is not available, stop and point to [setup instructions](references/setup.md); never substitute a different service or tool with the same name.
+5. Confirm the SQL Migrate `convert_sql` tool is available. In Claude Code plugin installs, the tool may appear under a plugin-qualified name. If it is missing, stop and point to [setup instructions](references/setup.md); never substitute a different service or tool with the same name.
 
 ## Supported routes
 

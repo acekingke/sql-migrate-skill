@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "sql-migrate": {
+      "type": "http",
+      "url": "https://sql.wula.online/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.api_key}"
+      }
+    }
+  }
+}

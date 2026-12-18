@@ -1,0 +1,28 @@
+{
+  "name": "sql-migrate",
+  "displayName": "SQL Migrate",
+  "version": "1.0.0",
+  "description": "Convert SQL Server and Oracle SQL through the SQL Migrate MCP service.",
+  "author": {
+    "name": "SQL Migrate",
+    "url": "https://sql.wula.online/"
+  },
+  "homepage": "https://sql.wula.online/",
+  "repository": "https://github.com/acekingke/sql-migrate-skill",
+  "keywords": [
+    "sql",
+    "database",
+    "migration",
+    "mcp"
+  ],
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "SQL Migrate API key",
+      "description": "Create this key in the Connect an AI client section of SQL Migrate. It uses your account quota.",
+      "required": true,
+      "sensitive": true
+    }
+  },
+  "privacyPolicyUrl": "https://sql.wula.online/privacy"
+}
